@@ -1,0 +1,75 @@
+/* Tema Dark — salas escuras, memória em cobre e ações em verde-lima.
+   Apenas apresentação: fotografias e cores originais das peças são preservadas.
+   Camada separada para manter o tema reversível e a impressão legível. */
+@media screen {
+ :root{--bg:#101412;--panel:#1a211d;--ink:#f3ede0;--muted:#b9bdb5;--line:#39443c;--accent:#e0ac80;--action:#d9ee73;color-scheme:dark}
+ body{background:var(--bg);color:var(--ink)}
+ .header,.header #principal,.header nav{background:#131a16;color:var(--ink)}
+ .header{border-bottom:1px solid var(--line)}
+ .header .brand svg{background:#f3ede0;border-radius:2px;padding:4px;color:#185440;box-sizing:content-box;width:32px;height:40px}
+ .brand small{color:var(--muted)}
+ .announcement{background:#223026;color:#e5e8db;border-bottom:1px solid #39443c}
+ .discovery-nav{background:#171e19;color:#d4d7cd;border-bottom:1px solid var(--line)}
+ .museum-hero{background:radial-gradient(ellipse at 0% 0%,#30413255,transparent 60%),#101412;border-bottom:1px solid var(--line)}
+ .hero-editorial h1{color:var(--ink)}.hero-editorial h1 em{color:var(--accent)}
+ .hero-editorial>p:not(.eyebrow){color:var(--muted)}
+ .hero-editorial .eyebrow:before{content:'';display:inline-block;width:7px;height:7px;background:var(--action);margin:0 10px 2px 0}
+ .gallery-stage,.gallery-stage:hover{background:radial-gradient(ellipse at 50% 45%,#414333 0%,#232c24 45%,#151e18 90%);color:var(--ink);border-left:1px solid var(--line)}
+ .object-caption{background:#1b241e;color:var(--ink);border:1px solid #52604a;border-left:3px solid var(--accent)}
+ .object-caption small{color:#c1c8b9}.stage-caption,.image-disclaimer{color:#e0e4d8}
+ .button:not(.outline),.light-button,.search button{background:var(--action);border-color:var(--action);color:#182015;font-weight:700}
+ .button:not(.outline):hover,.light-button:hover,.search button:hover{background:#e5fa8a;color:#182015}
+ .button.outline,.add-bag{background:transparent;border-color:#a48266;color:#f0ceac}
+ .button.outline:hover,.add-bag:hover{background:#34291f;color:#fff0df;border-color:var(--accent)}
+ .bag-count{background:var(--action);color:#182015}
+ .bag-toggle,.menu-toggle{color:var(--ink)}
+ .collection-card{border-color:var(--line);border-top:2px solid #6b8054;transition:border-color .2s,background .2s}
+ .collection-cups{background:linear-gradient(135deg,#223027,#19201c)}
+ .collection-memory{background:linear-gradient(135deg,#342921,#201b18);border-top-color:#af815e}
+ .collection-card:hover{border-color:var(--accent)}
+ .collection-card h3{color:var(--ink)}.collection-card .eyebrow{color:var(--accent)}
+ .collection-link{color:#e0edb5}.collection-images img.real-photo{background:transparent}
+ .editorial-band,.chapter-dark,.exhibit-cover,footer{background:#0b100d;color:var(--ink);border-block:1px solid var(--line)}
+ .editorial-layout .eyebrow,.chapter-dark .eyebrow,.exhibit-cover .eyebrow{color:var(--accent)}
+ .editorial-art:has(.real-photo){background:radial-gradient(ellipse,#3a3a2c,#19211b 80%);border:1px solid var(--line)}
+ .editorial-layout p:not(.eyebrow),.exhibit-cover p:not(.eyebrow){color:var(--muted)}
+ .card,.panel,.curatorial-method,.prompt-block,.purchase-panel{background:var(--panel);color:var(--ink);border-color:var(--line)}
+ .card:hover{color:var(--ink)}.card{border-top:1px solid #59634d}
+ .card-image,.card-image.photo-card,.photo-viewer,.viewer,.curatorial-sheet-head figure,.curatorial-sheet-head figure:has(img[src$=".jpg"]){background:#252d27}
+ .card .year{background:#152019;color:#f3ede0;border:1px solid #52604a}
+ .photo-card .card-badge{color:#d2d8cb}.card-badge{background:#152019;color:#f3ede0}
+ .card .product-category,.purchase-panel .eyebrow{color:var(--accent)}
+ .decade-section{background:#19201b;border-block:1px solid var(--line)}
+ .decade-grid a:hover{background:#2a3628}.museum-principles .principle-mark{border-color:#a48266;color:var(--accent)}
+ .search{background:#1b241e;border:1px solid var(--line)}.search input{color:var(--ink)}
+ input::placeholder,textarea::placeholder{color:#a7b1a3;opacity:1}
+ .tags a,.tags button,.angle-controls button{background:#1a211d;color:var(--ink);border-color:#53604f}
+ .tags button[aria-pressed=true],.angle-controls button[aria-pressed=true]{background:var(--action);border-color:var(--action);color:#182015}
+ .item-copy .piece-story p,.piece-story p:first-child{color:#d5d8cf}
+ .bag-dialog,.bag-head>button,.qty-controls button{background:#1a211d;color:var(--ink)}
+ .bag-dialog::backdrop{background:#000b;backdrop-filter:blur(4px)}
+ .toast{background:#d9ee73;color:#182015}.toast button{color:#182015}
+ .bag-item img,.cover-shirts img.real-photo{background:#252d27}
+ .yellow-object,.blue-object,.burgundy-object{background:#273028;color:var(--ink)}
+ .chapter-dark .story-object small{color:var(--muted)}
+ footer a:hover{color:var(--accent)}
+ :focus-visible{outline:3px solid var(--action);outline-offset:4px}
+ @media(max-width:680px){.gallery-stage{border-left:0;border-top:1px solid var(--line)}.header .brand svg{width:28px;height:34px}.collection-card{border-top-width:2px}}
+ @media(prefers-reduced-motion:reduce){.collection-card{transition:none}}
+}
+
+/* Desenhos de catálogo: mesma moldura editorial, sem simular fotografias. */
+@media screen{
+ .illustration-viewer{background:radial-gradient(ellipse at center,#304033,#1a241d 80%)}
+ .illustration-viewer img{padding:28px;object-fit:contain}
+ .collection-images:has(.illustration){display:flex;align-items:center;justify-content:center;padding:20px;min-height:310px}
+ .collection-images img.illustration{position:static;width:100%;height:285px;max-width:100%;object-fit:contain;aspect-ratio:auto;background:transparent;padding:0;filter:none;transform:none}
+ .collection-card:hover .collection-images img.illustration{transform:none}
+ .editorial-art img.illustration{width:100%;height:390px;max-width:100%;object-fit:contain;transform:none;filter:none}
+ .cover-shirts img.illustration{height:100%;object-fit:contain;transform:none;filter:none;background:transparent;padding:8px}
+ .hanging-shirt img.illustration{height:390px;object-fit:contain}
+ .card-image:has(.card-illustration){background:radial-gradient(ellipse at center,#344133,#202b23)}
+ @media(max-width:680px){.collection-images:has(.illustration){height:265px;min-height:0;padding:20px}.collection-images img.illustration{height:235px}.editorial-art img.illustration{height:330px}.cover-shirts img.illustration{width:31%;padding:4px}.hanging-shirt img.illustration{height:345px}}
+}
+
+.credit-entry{padding-block:30px;border-top:1px solid var(--line);scroll-margin-top:130px}.credit-entry h2{font-size:1.7rem}.credit-entry a{overflow-wrap:anywhere}
